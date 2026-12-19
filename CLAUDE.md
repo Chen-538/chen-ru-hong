@@ -62,3 +62,4 @@ v1 完成並依使用者回饋改過五輪，只在本機，未部署。最後�
 ## 2026-12-19
 - 作品列表加第 11 項「五金行進銷存系統」（PHP · MySQL｜41 項自動測試）；其他作品加「影片剪輯」。已重跑 subset_fonts.py、commit eef1250 推上 main。
 - 同日使用者嫌作品區、其他作品、接案區「都是文字沒照片」，要求直接刪掉：已刪 `#works`、其他作品、`#hire`（含右側時間軸 23:00）與對應 CSS，21:00 後直接接 23:59 聯絡。舊內容在 commit eef1250。
+- 同日：攝影區照片改成同尺寸（拿掉 tall／low），加 6 張 12 月風景（ph-pavilion、ph-avenue、ph-arch、ph-rainbow、ph-overpass、ph-xmas，來源 `總相簿\風景\`，已記進 build_assets.py）；木工區刪掉文字下方的 wood-saw 照片。
