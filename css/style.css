@@ -26,7 +26,7 @@ html:not(.js) #me{background:#DCEBF7;color:#10243D}
 html:not(.js) #wood{background:#EAD9BE;color:#2B1F12}
 html:not(.js) #kitchen{background:#FFD79A;color:#3A1C08}
 html:not(.js) #lens{background:#C2461F;color:#FFF3E6}
-html:not(.js) #night,html:not(.js) #hire,html:not(.js) #awards,html:not(.js) #bye{background:#0B1024;color:#E4ECF8}
+html:not(.js) #night,html:not(.js) #awards,html:not(.js) #bye{background:#0B1024;color:#E4ECF8}
 
 section{position:relative}
 .wrap{max-width:1280px;margin:0 auto;padding:clamp(72px,12vh,140px) var(--gutter)}
@@ -131,34 +131,14 @@ h1{font-size:clamp(84px,15vw,224px);line-height:1.05;letter-spacing:.02em}
 .shot span{position:absolute;left:0;right:0;bottom:0;padding:30px 12px 8px;color:#fff;font-family:var(--hand);font-size:20px;background:linear-gradient(0deg,rgba(0,0,0,.66),transparent)}
 
 /* 夜晚 */
-.night-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,80px);align-items:center;max-width:1280px;margin:0 auto;padding:clamp(72px,12vh,140px) var(--gutter) 0}
+.night-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,80px);align-items:center;max-width:1280px;margin:0 auto;padding:clamp(72px,12vh,140px) var(--gutter)}
 .night-hero img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
 .term{font:500 15px/1.9 var(--mono);opacity:.8;margin-top:20px}
-.works li{border-top:1px solid color-mix(in srgb,var(--ink) 22%,transparent)}
-.works li:last-child{border-bottom:1px solid color-mix(in srgb,var(--ink) 22%,transparent)}
-.works .row{display:grid;grid-template-columns:48px 1.4fr 1fr 1fr;gap:16px;align-items:baseline;width:100%;padding:20px 8px}
-.works .d{grid-column:2/-1;font-size:16px;line-height:1.7;opacity:.85;margin-top:-4px}
-.works .d a{white-space:nowrap}
-.others-title{font-family:var(--hand);font-weight:500;font-size:clamp(26px,2.6vw,34px);margin:72px 0 8px}
-.others .row{grid-template-columns:1fr 2fr;gap:24px;padding:16px 8px}
-.others strong{font-size:clamp(20px,1.8vw,24px)}
-.others .d{grid-column:auto;margin:0}
 #bye{overflow:hidden}
 #stars{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.works .n,.works .t,.works .s{font:500 14px var(--mono)}
-.works .n{opacity:.6}
-.works strong{font-family:var(--hand);font-weight:500;font-size:clamp(22px,2.2vw,30px);line-height:1.3}
-.works .s{text-align:right}
 
-/* 接案 */
-.hire-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(32px,5vw,80px)}
 .plain li{position:relative;padding-left:18px;margin-bottom:8px}
 .plain li::before{content:"";position:absolute;left:0;top:.72em;width:7px;height:7px;border-radius:50%;background:var(--sun)}
-.steps{counter-reset:s}
-.steps li{counter-increment:s;display:grid;grid-template-columns:48px 1fr;padding:12px 0;border-top:1px solid color-mix(in srgb,var(--ink) 22%,transparent)}
-.steps li::before{content:counter(s,decimal-leading-zero);font:500 15px/1.9 var(--mono);opacity:.6;grid-row:1/3}
-.steps b{font-family:var(--hand);font-weight:500;font-size:22px}
-.steps span{font-size:16px;opacity:.85}
 
 .bye{position:relative;z-index:1;min-height:88vh;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:12px}
 .mail{font:500 clamp(22px,4.2vw,58px)/1.3 var(--mono);text-decoration:none;margin:20px 0;overflow-wrap:anywhere}
@@ -185,18 +165,14 @@ h1{font-size:clamp(84px,15vw,224px);line-height:1.05;letter-spacing:.02em}
 
 @media (max-width:1000px){
   .rail{display:none}
-  .me-grid,.night-hero,.hire-grid{grid-template-columns:1fr}
+  .me-grid,.night-hero{grid-template-columns:1fr}
   .strips{height:52vh}
   .wood-grid{grid-template-columns:repeat(6,1fr);gap:10px}
   .w-a{grid-column:1/7;grid-row:auto;order:2}
   .w-text{grid-column:1/7;order:1}
   .w-b{grid-column:1/7;order:3}
   .w-c,.w-d,.w-e{grid-column:span 2;order:4}
-  .works .row{grid-template-columns:36px 1fr;padding:16px 4px}
-  .others .row{grid-template-columns:1fr;gap:4px}
   #stars{opacity:.5}
-  .works .t{display:none}
-  .works .s{grid-column:2;text-align:left}
 }
 @media (max-width:640px){
   body{font-size:17px}
